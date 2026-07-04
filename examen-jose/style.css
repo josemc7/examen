@@ -1,0 +1,123 @@
+#header {
+    position: fixed;
+    width: 100%;
+    height: 100px;
+    background-color: rgb(6, 97, 19);
+    z-index: 0;
+}
+.logo img{
+    float: left;
+    width: 100px;
+    height: 100px;    
+}
+
+.titulo{
+    color: white;
+    text-align: left;
+    position: relative;
+    z-index: 2;
+}
+body {
+    width: 100%;
+    height: 90%;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(83, 137, 238);
+}
+#escenario {
+    
+    height: 100px;
+    width: 100%;
+    position: absolute;
+
+    z-index: 3;
+}
+.sol img{
+    float: right;
+    width: 100px;
+    height: 100px; 
+    top: 20%;  
+    position: relative;
+}
+.nubes img{
+    float: right;
+    width: 100px;
+    height: 100px;   
+    position: absolute; 
+}
+.pajaros img{
+    float: right;
+    width: 100px;
+    height: 100px;   
+    position: absolute; 
+}
+.globo img{
+    position: fixed;
+    float: left;
+    left: 85%;
+    top: 40%; 
+    width: 80px;
+    height: 80px;    
+}
+#montanas img{
+    float: center;
+    height: 200px;
+    top: 70%;
+    width: 200px;
+}
+.montaña1 img{
+    position: absolute;
+    left: 0%;
+    top: 70%; 
+    width: 80px;
+    height: 80px;    
+}
+.montaña2 img{
+    position: absolute;
+    left: 10%;
+    top: 70%; 
+    width: 100px;
+    height: 100px;    
+}
+.montaña3 img{
+    position: absolute;
+    left: 20%;
+    top: 70%; 
+    width: 60px;
+    height: 60px;    
+}
+#bosque img{
+    float: center;
+    height: 200px;
+    width: 200px;
+}
+#construcciones img{
+    float: center;
+    height: 200px;
+    width: 200px;
+}
+#rio img{
+    float: center;
+    height: 200px;
+    width: 200px;
+}
+#careterra img{
+    float: center;
+    height: 200px;
+    width: 200px;
+}
+#flores img{
+    float: center;
+    height: 200px;
+    width: 200px;
+}
+footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 50px;
+    background-color: rgb(6, 97, 19);
+    z-index: 10;
+}
+
+
